@@ -1,5 +1,5 @@
 
-  # LostLink Mobile App (Copy)
+  # LostLink Mobile App
 
   This is a code bundle for LostLink AI Mobile App (Copy). The original project is available at https://www.figma.com/design/Qmk4GRkohodMBhAq1UfQqw/LostLink-AI-Mobile-App--Copy-.
 
