@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LostLink</string>
+    <string name="title_activity_main">LostLink</string>
+    <string name="package_name">com.jelo.lostlink</string>
+    <string name="custom_url_scheme">com.jelo.lostlink</string>
+</resources>
